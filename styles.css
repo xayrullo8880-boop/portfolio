@@ -219,3 +219,6 @@ input:focus, textarea:focus { outline: none; border-bottom-width: 2px; backgroun
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+/* spam botlar uchun yashirin maydon */
+.trap { position: absolute; left: -9999px; width: 1px; height: 1px; }
